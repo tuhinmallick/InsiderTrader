@@ -14,7 +14,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
+[![GPL-3.0 License][license-shield]][license-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 
 <!-- PROJECT LOGO -->
@@ -209,6 +209,10 @@ Project Link: [https://github.com/tuhinmallick/InsiderTrader](https://github.com
 [issues-shield]: https://img.shields.io/github/issues/tuhinmallick/InsiderTrader.svg?style=for-the-badge
 [issues-url]: https://github.com/tuhinmallick/InsiderTrader/issues
 [license-shield]: https://img.shields.io/github/license/tuhinmallick/InsiderTrader.svg?style=for-the-badge
-[license-url]: https://github.com/tuhinmallick/InsiderTrader/blob/master/LICENSE.txt
+[license-url]: https://github.com/tuhinmallick/InsiderTrader/blob/main/LICENSE.md
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/tuhinmallick
+## Site
+
+This site is powered by [Netlify](https://www.netlify.com).
+
